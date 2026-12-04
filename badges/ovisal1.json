@@ -12,7 +12,7 @@
         "course": "https://sfdx-hardis-training.cloudity.com"
       },
       "issuedOn": "2026-12-04",
-      "issuedAt": "2026-12-04T17:59:17Z",
+      "issuedAt": "2026-12-04T18:05:32Z",
       "evidence": [
         {
           "type": "Repository",
@@ -20,7 +20,7 @@
         },
         {
           "type": "ClaimIssue",
-          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/456"
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/457"
         }
       ],
       "image": "https://sfdx-hardis-training.cloudity.com/badges/img/ovisal1-level-1.svg",
