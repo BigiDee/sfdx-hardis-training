@@ -2,8 +2,8 @@
 
 # Course statistics
 
-Read every Monday and after every badge awarded, from the public repositories of the 134 learners who set up the course, and from the badges they claimed.
-Last update: 2026-12-03.
+Read every Monday and after every badge awarded, from the public repositories of the 135 learners who set up the course, and from the badges they claimed.
+Last update: 2026-12-04.
 
 ## Started and completed
 
@@ -11,8 +11,8 @@ A level is started when its first branch exists in the learner's repository, and
 
 | Level | Started | Share of learners | Completed | Share of started |
 |---|---|---|---|---|
-| Level 1 - Contributor basics | 133 | 99% | 86 | 65% |
-| Level 2 - Contributor advanced | 71 | 53% | 43 | 61% |
+| Level 1 - Contributor basics | 134 | 99% | 87 | 65% |
+| Level 2 - Contributor advanced | 72 | 53% | 43 | 60% |
 | Level 3 - Release Manager | 48 | 36% | 26 | 54% |
 
 ## Time spent
@@ -30,7 +30,7 @@ The median time of the learners who went through, next to the estimate each lab 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
 | Labs 1.3 to 1.6 | 1 h 05 | 53 min | 18 min | 87 |
-| Lab 1.7 | 25 min | 28 min | 7 min | 93 |
+| Lab 1.7 | 25 min | 28 min | 7 min | 95 |
 
 ### Level 2 - Contributor advanced
 
