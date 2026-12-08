@@ -12,7 +12,7 @@ A level is started when its first branch exists in the learner's repository, and
 | Level | Started | Share of learners | Completed | Share of started |
 |---|---|---|---|---|
 | Level 1 - Contributor basics | 137 | 99% | 88 | 64% |
-| Level 2 - Contributor advanced | 77 | 56% | 46 | 60% |
+| Level 2 - Contributor advanced | 77 | 56% | 47 | 61% |
 | Level 3 - Release Manager | 48 | 35% | 26 | 54% |
 
 ## Time spent
@@ -30,7 +30,7 @@ The median time of the learners who went through, next to the estimate each lab 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
 | Labs 1.3 to 1.6 | 1 h 05 | 53 min | 18 min | 90 |
-| Lab 1.7 | 25 min | 28 min | 7 min | 97 |
+| Lab 1.7 | 25 min | 28 min | 7 min | 98 |
 
 ### Level 2 - Contributor advanced
 
@@ -39,11 +39,11 @@ The median time of the learners who went through, next to the estimate each lab 
 | Labs 2.1 and 2.2 | 40 min | 1 h 09 | 26 min | 62 |
 | Lab 2.3 | 30 min | 50 min | 15 min | 60 |
 | Lab 2.4 | 30 min | 1 h 04 | 17 min | 54 |
-| Lab 2.5 | 30 min | 25 min | 7 min | 50 |
-| Lab 2.6 | 25 min | 27 min | 10 min | 50 |
+| Lab 2.5 | 30 min | 25 min | 7 min | 51 |
+| Lab 2.6 | 25 min | 26 min | 10 min | 51 |
 | Lab 2.7 | 35 min | 45 min | 12 min | 48 |
 | Lab 2.8 | 20 min | 26 min | 7 min | 47 |
-| Lab 2.9 | 30 min | 49 min | 14 min | 47 |
+| Lab 2.9 | 30 min | 49 min | 14 min | 48 |
 
 ### Level 3 - Release Manager
 
