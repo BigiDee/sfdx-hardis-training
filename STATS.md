@@ -3,7 +3,7 @@
 # Course statistics
 
 Read every Monday and after every badge awarded, from the public repositories of the 138 learners who set up the course, and from the badges they claimed.
-Last update: 2026-12-07.
+Last update: 2026-12-08.
 
 ## Started and completed
 
@@ -12,7 +12,7 @@ A level is started when its first branch exists in the learner's repository, and
 | Level | Started | Share of learners | Completed | Share of started |
 |---|---|---|---|---|
 | Level 1 - Contributor basics | 137 | 99% | 88 | 64% |
-| Level 2 - Contributor advanced | 76 | 55% | 45 | 59% |
+| Level 2 - Contributor advanced | 77 | 56% | 46 | 60% |
 | Level 3 - Release Manager | 48 | 35% | 26 | 54% |
 
 ## Time spent
@@ -22,14 +22,14 @@ The median time of the learners who went through, next to the estimate each lab 
 | Level | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
 | Level 1 - Contributor basics | 1 h 30 | 1 h 31 | 33 min | 83 |
-| Level 2 - Contributor advanced | 4 h | 8 h 06 | 2 h 03 | 43 |
+| Level 2 - Contributor advanced | 4 h | 7 h 21 | 1 h 54 | 44 |
 | Level 3 - Release Manager | 6 h 55 | 9 h 52 | 2 h 56 | 17 |
 
 ### Level 1 - Contributor basics
 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
-| Labs 1.3 to 1.6 | 1 h 05 | 53 min | 18 min | 89 |
+| Labs 1.3 to 1.6 | 1 h 05 | 53 min | 18 min | 90 |
 | Lab 1.7 | 25 min | 28 min | 7 min | 97 |
 
 ### Level 2 - Contributor advanced
@@ -37,13 +37,13 @@ The median time of the learners who went through, next to the estimate each lab 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
 | Labs 2.1 and 2.2 | 40 min | 1 h 09 | 26 min | 62 |
-| Lab 2.3 | 30 min | 49 min | 15 min | 59 |
-| Lab 2.4 | 30 min | 1 h 04 | 17 min | 52 |
-| Lab 2.5 | 30 min | 25 min | 7 min | 49 |
-| Lab 2.6 | 25 min | 26 min | 10 min | 49 |
-| Lab 2.7 | 35 min | 45 min | 12 min | 47 |
-| Lab 2.8 | 20 min | 27 min | 7 min | 46 |
-| Lab 2.9 | 30 min | 50 min | 14 min | 46 |
+| Lab 2.3 | 30 min | 50 min | 15 min | 60 |
+| Lab 2.4 | 30 min | 1 h 04 | 17 min | 54 |
+| Lab 2.5 | 30 min | 25 min | 7 min | 50 |
+| Lab 2.6 | 25 min | 27 min | 10 min | 50 |
+| Lab 2.7 | 35 min | 45 min | 12 min | 48 |
+| Lab 2.8 | 20 min | 26 min | 7 min | 47 |
+| Lab 2.9 | 30 min | 49 min | 14 min | 47 |
 
 ### Level 3 - Release Manager
 

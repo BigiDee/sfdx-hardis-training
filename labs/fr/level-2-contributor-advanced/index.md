@@ -4,12 +4,12 @@ description: "Affrontez ce que les vraies livraisons Salesforce vous envoient : 
 id: l2-home
 level: 2
 lang: fr
-source_rev: "004e81e2655e887c89746a0d8b12b2f88241aeb1"
+source_rev: "2952c5c010a2e9d894a51c55194108be64c60d26"
 ---
 
 # Niveau 2 - Contributeur Salesforce DevOps avancé
 
-**Durée** : environ 6 h 15.<!-- observed --> Observé sur les Labs 2.1 à 2.9 : médiane 8 h 06, 43 participants, le plus rapide 2 h 03.<!-- /observed -->
+**Durée** : environ 6 h 15.<!-- observed --> Observé sur les Labs 2.1 à 2.9 : médiane 7 h 21, 44 participants, le plus rapide 1 h 54.<!-- /observed -->
 
 **Prérequis** : le [Niveau 1](../level-1-contributor-basics/index.md). Pas facultatif : chaque lab
 d'ici suppose que la boucle est automatique pour vous.
