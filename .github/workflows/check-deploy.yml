@@ -47,6 +47,7 @@ jobs:
           persist-credentials: true
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0 # Fetch all branches
+      
       # Login & check deploy with test classes & code coverage
       - name: Login & Simulate deployment
         if: ${{ !startsWith(github.head_ref, 'auto-fix/') &&
@@ -123,6 +124,12 @@ jobs:
       - name: Archive sfdx-hardis reports
         if: success() || failure()
         uses: actions/upload-artifact@v4
+
+        # Fix suggested by Chat GPT
+      - name: MegaLinter
+        uses: oxsecurity/megalinter/flavors/salesforce@...
         with:
           name: sfdx-hardis reports
           path: hardis-report
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
