@@ -5,10 +5,11 @@ description: "Transportez trois User Stories approuvées sur cinq de uat vers pr
 level: 3
 lab: 10
 lang: fr
-source_rev: "92059e14e52f1f49b12b3094f858ed9ed50a5435"
+source_rev: "b8ec55b53fde317051e19a896475acce471314b5"
 screenshots:
   - annotated/vscode/welcome-custom-menu-3
   - annotated/vscode/pipeline-config-danger--promotion-branches
+  - annotated/vscode/pipeline-config-danger-2--promotion-steps
   - annotated/vscode/pipeline-branch-modal-promotion--pick-what-goes
   - annotated/vscode/promotion-create-select--confirm
   - annotated/vscode/promotion-create-conflict--recommended
@@ -93,14 +94,18 @@ chaque promotion depuis.
 1. Ouvrez le panneau **DevOps Pipeline**, le menu engrenage, puis **Configure Pipeline Settings**
 2. Choisissez la portée **Global Settings**, et ouvrez l'onglet **Danger Zone**
 
-   ![La Danger Zone des Global Pipeline Settings, avec les deux réglages des promotion branches](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
+   ![La Danger Zone des Global Pipeline Settings, avec Enable promotion branches](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
 
-3. Lisez la ligne en haut de cet onglet avant tout le reste : *Use these settings with caution, be
-   sure to understand their impact as they drift from DevOps best practices.*
+3. Lisez la ligne en haut de cet onglet avant tout le reste : *Use these settings with caution:
+   they move away from DevOps best practices.* Son lien **Why and when to use them** ouvre la page
+   qui explique chacun d'eux
 4. Vérifiez que **Enable promotion branches** **(1)** affiche **Enabled** : la fonctionnalité
    est active pour tout le projet
-5. Vérifiez que **Allowed promotion steps** **(2)** contient une ligne, source `uat` et cible
-   `preprod` : la seule étape sur laquelle un release manager peut ici assembler une promotion
+5. Faites défiler au-delà de **Detect manual cherry-picks**, et vérifiez que **Allowed promotion
+   steps** **(2)** contient une ligne, source `uat` et cible `preprod` : la seule étape sur
+   laquelle un release manager peut ici assembler une promotion
+
+   ![La Danger Zone des Global Pipeline Settings, défilée jusqu'à Allowed promotion steps](../../_assets/annotated/vscode/pipeline-config-danger-2--promotion-steps.png)
 
 #### Pourquoi
 
