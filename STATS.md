@@ -36,7 +36,7 @@ The median time of the learners who went through, next to the estimate each lab 
 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
-| Labs 2.1 and 2.2 | 40 min | 1 h 09 | 26 min | 62 |
+| Labs 2.1 and 2.2 | 40 min | 1 h 10 | 26 min | 62 |
 | Lab 2.3 | 30 min | 50 min | 15 min | 59 |
 | Lab 2.4 | 30 min | 1 h 05 | 17 min | 54 |
 | Lab 2.5 | 30 min | 25 min | 7 min | 51 |
@@ -50,7 +50,7 @@ The median time of the learners who went through, next to the estimate each lab 
 | Labs | First estimate | Median | Fastest | Learners |
 |---|---|---|---|---|
 | Lab 3.1 | 50 min | 40 min | 10 min | 36 |
-| Lab 3.2 | 25 min | 23 min | 6 min | 35 |
+| Lab 3.2 | 25 min | 25 min | 8 min | 36 |
 | Lab 3.3 | 45 min | 51 min | 18 min | 35 |
 | Lab 3.4 | 35 min | 17 min | 6 min | 18 |
 | Lab 3.5 | 35 min | 52 min | 19 min | 18 |
