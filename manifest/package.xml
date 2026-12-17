@@ -80,12 +80,12 @@
         <name>RemoteSiteSetting</name>
     </types>
     <types>
-        <members>Installation__c.Installation_Date_Not_Past</members>
-        <name>ValidationRule</name>
-    </types>
-    <types>
         <members>backfill-crew-size</members>
         <name>Script</name>
+    </types>
+    <types>
+        <members>Installation__c.Installation_Date_Not_Past</members>
+        <name>ValidationRule</name>
     </types>
     <version>64.0</version>
 </Package>
